@@ -1,0 +1,6 @@
+{
+  "name": "206 OBD Studio",
+  "description": "Production-oriented OBD-II diagnostics, live telemetry, DTC analysis, and session logging app for Peugeot 206 and standard J1979 vehicles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

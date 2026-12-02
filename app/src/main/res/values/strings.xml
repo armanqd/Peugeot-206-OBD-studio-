@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">206 OBD Studio</string>
+    <string name="safety_disclaimer_title">Informational Diagnostic Tool</string>
+    <string name="safety_disclaimer_body">206 OBD Studio is an informational OBD-II reader. It is not a substitute for professional mechanical or electrical diagnosis. Do not interact with your phone while driving — perform diagnostic scans and code clears only while safely parked.</string>
+    <string name="demo_mode_banner">DEMO MODE — SIMULATED ECU DATA</string>
+    <string name="parked_only_reminder">Parked-only action: Ensure vehicle is stationary with parking brake engaged.</string>
+    <string name="clear_dtc_warning">Clearing diagnostic trouble codes erases stored emission fault data, clears freeze-frame snapshots, and resets all OBD-II readiness monitors to Not Ready. Clearing a code does NOT repair the underlying mechanical or electrical fault.</string>
+</resources>
